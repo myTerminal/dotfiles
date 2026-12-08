@@ -29,19 +29,19 @@ esac
 # Execute the appropriate command
 case "${mt_mode}" in
     "lock")
-        mt-session-lock-now
+        mt-desktop-session-lock-now
         ;;
 
     "indoor")
-        mt-session-lock-switch disable
+        mt-desktop-session-lock-switch disable
         ;;
 
     "outdoor")
-        mt-session-lock-switch enable
+        mt-desktop-session-lock-switch enable
         ;;
 
     "quit")
-        mt-session-quit
+        mt-desktop-session-quit
         ;;
 
     "sleep" | "suspend")

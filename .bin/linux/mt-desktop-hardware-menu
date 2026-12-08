@@ -9,23 +9,23 @@ mt_menu=$(echo -e "bluetooth\nbrightness\ncolor-temperature\ndisplay orientation
 # Spawn the appropriate menu based on choice
 case "${mt_menu}" in
     "bluetooth")
-        mt-bluetooth-devices
+        mt-desktop-bluetooth-devices
         ;;
 
     "brightness")
-        mt-display-brightness-set
+        mt-desktop-display-brightness-set
         ;;
 
     "color-temperature")
-        mt-display-color-temperature-switch
+        mt-desktop-display-color-temperature-switch
         ;;
 
     "display orientation")
-        mt-display-orientation-switch
+        mt-desktop-display-orientation-switch
         ;;
 
     "audio output")
-        mt-audio-output-switch
+        mt-desktop-audio-output-switch
         ;;
 
     "restart network")
