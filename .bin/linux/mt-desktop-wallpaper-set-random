@@ -2,6 +2,7 @@
 
 WALLPAPERS_DIR=~/_store/Vault-Mobile/media/wallpapers/
 
+# REQ: Set a random wallpaper
 if [ "$XDG_SESSION_TYPE" == "wayland" ]; then
     fd . $WALLPAPERS_DIR -t f -0 | shuf -n1 -z | xargs -0 swaybg -m fill -i
 else

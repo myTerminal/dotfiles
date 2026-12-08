@@ -127,19 +127,23 @@ tiling_drag modifier titlebar
 exec picom -i 0.95 -m 1.0 -D 0
 
 # start a terminal
+# REQ: Set default terminal emulator
 bindsym $mod+Return exec urxvt
 
 # Bind rofi 'windows' menu
+# REQ: Configure window switcher
 bindsym $mod+z exec \
         rofi \
         -show window
 
 # Bind rofi 'run' menu
+# REQ: Configure app launcher
 bindsym $mod+x exec \
         rofi \
         -show run
 
 # Set key-bindings for flameshot
+# REQ: Configure shortcuts for screenshots
 bindsym $mod+Shift+comma exec flameshot gui
 bindsym $mod+Shift+period exec flameshot full -p ~/Desktop
 

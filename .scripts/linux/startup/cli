@@ -2,8 +2,10 @@
 
 # Start pipewire if not already running
 if [[ ! $(pgrep -u $(id -u) pipewire) ]]; then
+    # REQ: Start pipewire session for CLI
     dbus-run-session pipewire &> /dev/null &
 fi
 
 # Start applications
+# REQ: Autostart applications for CLI
 udiskie &

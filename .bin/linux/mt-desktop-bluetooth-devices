@@ -13,6 +13,7 @@ parsed_result=$(sbcl --script ~/.assets/parsers/bt-parser.lisp ${devices_result}
 result=$(echo -e ${parsed_result}\\n[Disconnect] | ${mt_prompter})
 
 # Check whether it's a connect or disconnect
+# REQ: Alter bluetooth connection
 if [ "${result}" == "[Disconnect]" ]; then
     # Disconnect from the connected device
     bluetoothctl disconnect

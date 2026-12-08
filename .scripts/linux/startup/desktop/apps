@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 
+# REQ: Start pCloud for GUI
 ~/.bin/linux/mt-run-if-not-running pCloud
 
 if [ "$XDG_SESSION_TYPE" == "wayland" ]; then
+    # REQ: Start mako for GUI
     ~/.bin/linux/mt-run-if-not-running mako
 fi

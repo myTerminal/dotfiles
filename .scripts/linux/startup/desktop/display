@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
 
+# REQ: Set random wallpaper for GUI
 ~/.bin/linux/mt-desktop-wallpaper-set-random
 
 if [ "$XDG_SESSION_TYPE" == "wayland" ]; then
+    # REQ: Configure color theming for GUI
     gsettings set org.gnome.desktop.interface gtk-theme 'Obsidian-2-Gray'
     gsettings set org.gnome.desktop.interface icon-theme 'Obsidian-Sand'
     gsettings set org.gnome.desktop.interface cursor-theme 'Bibata-Original-Classic'

@@ -21,4 +21,5 @@ xrandr_devices=$(xrandr)
 primary_display=$(sbcl --script ~/.assets/parsers/xrandr-parser.lisp primary $(xrandr))
 
 # Rotate the screen based on selection
+# REQ: Change screen display orientation
 xrandr --output "${primary_display}" --rotate "${mt_response}"

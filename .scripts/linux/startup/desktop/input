@@ -2,5 +2,6 @@
 
 # Turn ON the Numlock
 if [ $(command -v numlockx) ]; then
+    # REQ: Enable numlock for GUI
     numlockx
 fi

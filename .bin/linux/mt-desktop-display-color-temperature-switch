@@ -13,6 +13,7 @@ else
 fi
 
 # Execute the appropriate command based on choice
+# REQ: Change screen color temperature
 case "${mt_mode}" in
     n | night )
         mt_message="Night mode"

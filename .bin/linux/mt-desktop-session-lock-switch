@@ -8,11 +8,13 @@ fi
 case "${1}" in
     enable | activate)
         # Start xss-lock
+        # REQ: Enable auto screen lock on sleep
         xss-lock --transfer-sleep-lock -- mt-session-lock-now --nofork &
         ;;
 
     disable | deactivate)
         # Disable session lock
+        # REQ: Disable auto screen lock on sleep
         killall xss-lock
         ;;
 

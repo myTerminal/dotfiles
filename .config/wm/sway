@@ -77,17 +77,40 @@ client.placeholder      $c_darkest             $c_darkest             $c_primary
 client.background       $c_darkest
 
 bar {
+    # REQ: Show active/inactive workspaces
+    # REQ: Show active special mode(s)
+    # REQ: Show active window title
+    # REQ: Show screen lock preventer
+    # REQ: Show network details
+    # REQ: Show home clock
+    # REQ: Show work clock
+    # REQ: Show local clock
+    # REQ: Show tray icons
+    # REQ: Show session details (username, hostname, etc.)
+    # REQ: Show active windows (taskbar)
+    # REQ: Show CPU temperature
+    # REQ: Show CPU usage/load
+    # REQ: Show memory
+    # REQ: Show storage
+    # REQ: Show screen backlight
+    # REQ: Show keyboard toggles
+    # REQ: Show sound volume and audio controls
+    # REQ: Show batter(y/ies) state
     swaybar_command waybar
 }
 
 # start a terminal
+# REQ: Set default terminal emulator
 bindsym $mod+Return exec foot
 
 # Bind fuzzel 'run' menu
+# REQ: Configure window switcher
+# REQ: Configure app launcher
 bindsym $mod+x exec \
         fuzzel
 
 # Set key-bindings for screenshots
+# REQ: Configure shortcuts for screenshots
 bindsym $mod+Shift+comma exec grim -g "$(slurp)" - | swappy -f -
 bindsym $mod+Shift+period exec grim - | swappy -f -
 

@@ -29,6 +29,7 @@ sink_id=$(echo "$selected_sink" | grep -oE '[0-9]+' | head -n1)
 sink_name=$(echo "$selected_sink" | awk -F'([0-9]+\\.\\s*|\\s*\\[vol:)' '{print $2}')
 
 # Perform the switch, if possible
+# REQ: Switch audio output device
 if [[ -n "$sink_id" ]]; then
     wpctl set-default "$sink_id"
     show-message "Default sink set to: $sink_name"
