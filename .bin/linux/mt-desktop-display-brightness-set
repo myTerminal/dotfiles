@@ -74,6 +74,6 @@ xrandr_devices=$(xrandr)
 primary_display=$(sbcl --script ~/.assets/parsers/xrandr-parser.lisp primary $(xrandr))
 
 # Set brightness
-# REQ: Change display brightness
+# REQ: Set display brightness
 xrandr --output "${primary_display}" --brightness ${mt_brightness}
 echo "Brightness set to ${mt_brightness}"
