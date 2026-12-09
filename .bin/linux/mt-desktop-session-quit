@@ -4,16 +4,16 @@ if [ "$XDG_SESSION_TYPE" == "wayland" ]; then
     notify-send "Closing all applications..." --urgency=low
 
     if [[ "$XDG_CURRENT_DESKTOP" == *"niri"* ]]; then
-	niri msg --json windows | jq -r '.[].id' | while read -r id; do
-	    niri msg action close-window --id "$id"
-	done
-	sleep 2
-	niri msg action quit --skip-confirmation
+	    niri msg --json windows | jq -r '.[].id' | while read -r id; do
+	        niri msg action close-window --id "$id"
+	    done
+	    sleep 2
+	    niri msg action quit --skip-confirmation
     else
-	swaymsg [class=".*"] kill
-	swaymsg [app_id=".*"] kill
-	sleep 2
-	sway exit
+	    swaymsg [class=".*"] kill
+	    swaymsg [app_id=".*"] kill
+	    sleep 2
+	    sway exit
     fi
 else
     notify-send "Closing all applications..." --urgency=low
