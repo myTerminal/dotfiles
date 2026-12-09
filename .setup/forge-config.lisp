@@ -74,6 +74,7 @@
   ("niri" (:opensuse) (:mac))
   ("Waybar" (:opensuse) (:mac))
   ("xrandr" (:opensuse) (:mac))
+  ("xwayland-satellite" (:opensuse) (:mac))
   ("wlr-randr" (:opensuse) (:mac))
   ("wdisplays" (:opensuse) (:mac))
   ("xss-lock" (:opensuse) (:mac))
