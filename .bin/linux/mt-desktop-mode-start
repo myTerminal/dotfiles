@@ -5,8 +5,12 @@ case "${1}" in
         startx ~/.xinitrc
         ;;
 
-    *)
+    w)
         XDG_SESSION_TYPE=wayland dbus-run-session sway -c ~/.config/wm/sway
+        ;;
+
+    *)
+        XDG_SESSION_TYPE=wayland dbus-run-session niri --session
         ;;
 esac
 
