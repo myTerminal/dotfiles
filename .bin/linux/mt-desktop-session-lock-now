@@ -3,6 +3,10 @@
 # Enable session lock and lock instantly
 # REQ: Lock screen
 if [ "$XDG_SESSION_TYPE" == "wayland" ]; then
+    if [[ "$XDG_CURRENT_DESKTOP" == *"niri"* ]]; then
+        mt-desktop-session-lock-switch enable
+    fi
+
     fd . ~/_store/Vault/media/lockscreens/ -t f -0 --exclude '_*' | shuf -n1 -z | xargs -0 swaylock -t -i
 else
     mt-desktop-session-lock-switch enable &
