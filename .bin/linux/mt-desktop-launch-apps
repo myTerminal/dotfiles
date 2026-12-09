@@ -1,7 +1,18 @@
 #!/usr/bin/env bash
 
-command=$1
+# Detect display and set prompter
+. ~/.assets/libs/bash/select-prompter
 
+# Check for supplied argument
+if [ "${1}" ]; then
+    # Use the supplied argument
+    mt_command="${1}"
+else
+    # Prompt for a choice
+    mt_command=$(echo -e "full\nexpress\ngaming" | ${mt_prompter})
+fi
+
+# REQ: Launch multiple applications
 case "${1}" in
     e | express )
         exec emacs & disown
