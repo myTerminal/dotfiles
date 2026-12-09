@@ -170,7 +170,7 @@ bindsym $mod+Shift+x exec ~/.bin/linux/mt-desktop-session-menu
 bindsym $mod+Shift+z exec ~/.bin/linux/mt-desktop-hardware-menu
 
 # Bind session lock
-bindsym Control+Shift+l exec mt-session-lock-now
+bindsym Control+Shift+l exec mt-desktop-session-lock-now
 
 # Force D-Bus to synchronize with active session
 exec --no-startup-id dbus-update-activation-environment --all
