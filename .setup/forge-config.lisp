@@ -71,6 +71,7 @@
   ("picom" (:opensuse) (:mac))
   ("i3" (:xbps "i3" "i3status" "i3lock") (:opensuse) (:mac))
   ("sway" (:opensuse) (:mac))
+  ("niri" (:opensuse) (:mac))
   ("Waybar" (:opensuse) (:mac))
   ("xrandr" (:opensuse) (:mac))
   ("wlr-randr" (:opensuse) (:mac))

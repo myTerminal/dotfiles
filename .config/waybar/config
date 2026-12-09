@@ -5,6 +5,7 @@
         "height": 30,
         "spacing": 4,
         "modules-left": [
+            "niri/workspaces",
             "sway/workspaces",
             "sway/mode"
         ],

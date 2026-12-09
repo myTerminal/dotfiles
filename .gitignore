@@ -23,6 +23,7 @@
 !/.config/foot
 /.config/foot/*
 !/.config/foot/foot.ini
+!/.config/niri
 !/.config/wm
 !/.config/waybar
 !/.config/rofi
