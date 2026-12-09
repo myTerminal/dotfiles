@@ -666,18 +666,18 @@ binds {
     Mod+Shift+z hotkey-overlay-title="Open hardware menu" { spawn "mt-desktop-hardware-menu"; }
 }
 
-// workspace "1)  Home"
+workspace "1)  Home"
 workspace "2)  Code"
-workspace "3)  Studio"
-workspace "4)  Play"
-workspace "5)  Text"
+// workspace "3)  Studio"
+// workspace "4)  Play"
+workspace "3)  Text"
 // workspace "5)  Notes"
 // workspace "6)  Writing"
 // workspace "7)  People"
 // workspace "8)  Emails"
-workspace "8)  Social"
-workspace "9)  Web"
-workspace "10)  Auth"
+workspace "4)  Social"
+workspace "5)  Web"
+workspace "6)  Auth"
 
 window-rule {
     match app-id="Emacs"
@@ -685,53 +685,53 @@ window-rule {
 }
 window-rule {
     match app-id="Darktable"
-    open-on-workspace "3)  Studio"
+    open-on-workspace "1)  Home"
 }
 window-rule {
     match app-id="gimp"
-    open-on-workspace "3)  Studio"
+    open-on-workspace "1)  Home"
 }
 window-rule {
     match app-id="Audacity"
-    open-on-workspace "3)  Studio"
+    open-on-workspace "1)  Home"
 }
 window-rule {
     match app-id="com.obsproject.Studio"
-    open-on-workspace "3)  Studio"
+    open-on-workspace "1)  Home"
 }
 window-rule {
     match app-id="blender"
-    open-on-workspace "3)  Studio"
+    open-on-workspace "1)  Home"
 }
 window-rule {
     match app-id="steam"
-    open-on-workspace "4)  Play"
+    open-on-workspace "1)  Home"
 }
 window-rule {
     match app-id="org.clementine_player.Clementine"
-    open-on-workspace "4)  Play"
+    open-on-workspace "1)  Home"
 }
 window-rule {
     match app-id="Logseq"
-    open-on-workspace "5)  Text"
+    open-on-workspace "3)  Text"
 }
 window-rule {
     match app-id="obsidian"
-    open-on-workspace "5)  Text"
+    open-on-workspace "3)  Text"
 }
 window-rule {
     match app-id="org.telegram.desktop"
-    open-on-workspace "8)  Social"
+    open-on-workspace "4)  Social"
 }
 window-rule {
     match app-id="eu.betterbird.Betterbird"
-    open-on-workspace "8)  Social"
+    open-on-workspace "4)  Social"
 }
 window-rule {
     match app-id="waterfox"
-    open-on-workspace "9)  Web"
+    open-on-workspace "5)  Web"
 }
 window-rule {
     match app-id="org.keepassxc.KeePassXC"
-    open-on-workspace "10)  Auth"
+    open-on-workspace "6)  Auth"
 }
