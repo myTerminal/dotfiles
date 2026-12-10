@@ -2,4 +2,5 @@
 
 echo "
 swaymsg output '${2}' scale ${1}
+niri msg output '${2}' scale ${1}
 " >> ~/.configure-output-devices
