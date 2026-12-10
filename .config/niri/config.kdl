@@ -349,11 +349,6 @@ window-rule {
     open-floating true
 }
 
-window-rule {
-    match app-id="obsidian"
-    open-maximized true
-}
-
 // Example: block out two password managers from screen capture.
 // (This example rule is commented out with a "/-" in front.)
 /-window-rule {
@@ -687,30 +682,37 @@ workspace "6)  Auth"
 window-rule {
     match app-id="Emacs"
     open-on-workspace "2)  Code"
+    open-maximized true
 }
 window-rule {
     match app-id="Darktable"
     open-on-workspace "1)  Home"
+    open-maximized true
 }
 window-rule {
     match app-id="gimp"
     open-on-workspace "1)  Home"
+    open-maximized true
 }
 window-rule {
     match app-id="Audacity"
     open-on-workspace "1)  Home"
+    open-maximized true
 }
 window-rule {
     match app-id="com.obsproject.Studio"
     open-on-workspace "1)  Home"
+    open-maximized true
 }
 window-rule {
     match app-id="blender"
     open-on-workspace "1)  Home"
+    open-maximized true
 }
 window-rule {
     match app-id="steam"
     open-on-workspace "1)  Home"
+    open-maximized true
 }
 window-rule {
     match app-id="org.clementine_player.Clementine"
@@ -735,8 +737,10 @@ window-rule {
 window-rule {
     match app-id="waterfox"
     open-on-workspace "5)  Web"
+    open-maximized true
 }
 window-rule {
     match app-id="org.keepassxc.KeePassXC"
     open-on-workspace "6)  Auth"
+    open-maximized true
 }
