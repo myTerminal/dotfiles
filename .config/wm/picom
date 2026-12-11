@@ -1,0 +1,2 @@
+# Use picom as a compositor
+exec picom --backend xrender -i 0.95 -m 1.0 -D 0

@@ -1,4 +1,5 @@
 include ~/.config/wm/common
+include ~/.config/wm/picom
 
 set $mod Mod4
 
@@ -122,9 +123,6 @@ bar {
 # move tiling windows via drag & drop by left-clicking into the title bar,
 # or left-clicking anywhere into the window while holding the floating modifier.
 tiling_drag modifier titlebar
-
-# Use picom as a compositor
-exec picom -i 0.95 -m 1.0 -D 0
 
 # start a terminal
 # REQ: Set default terminal emulator
