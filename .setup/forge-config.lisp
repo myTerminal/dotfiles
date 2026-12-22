@@ -99,6 +99,7 @@
   ("logseq" (:flatpak ("com.logseq.Logseq" "logseq")) (:cask "loqseq"))
   ("obsidian" (:void) (:opensuse) (:cask "obsidian"))
   ("waterfox" (:void) (:opensuse) (:cask "waterfox"))
+  ("qutebrowser" (:mac))
   ("chromium" (:cask "chromium"))
   ("mullvad-browser" (:void) (:opensuse) (:mac))
   ("tor-browser" (:void) (:opensuse) (:mac))

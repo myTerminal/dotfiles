@@ -390,6 +390,8 @@ binds {
     // REQ: Configure app launcher
     Mod+X hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen" { spawn "mt-desktop-session-lock-now"; }
+    // REQ: Set a quick launch web browser
+    Mod+y hotkey-overlay-title="Launch a quick web browser window: qutebrowser" { spawn-sh "qutebrowser https://search.brave.com/ask"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.

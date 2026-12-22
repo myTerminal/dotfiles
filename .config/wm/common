@@ -174,3 +174,7 @@ bindsym Control+Shift+l exec mt-desktop-session-lock-now
 
 # Force D-Bus to synchronize with active session
 exec --no-startup-id dbus-update-activation-environment --all
+
+# Bind a quick web browser spawn
+# REQ: Set a quick launch web browser
+bindsym $mod+y exec qutebrowser https://search.brave.com/ask
