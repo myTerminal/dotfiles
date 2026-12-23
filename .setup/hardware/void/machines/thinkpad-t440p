@@ -4,6 +4,10 @@
 # device-specific setup for 2013 Lenovo ThinkPad T440p and mostly follows steps
 # from https://wiki.archlinux.org/title/Lenovo_ThinkPad_T440p
 
+# Set display scaling
+. ~/.setup/hardware/configure-dpi-for-xorg 96 # Shouldn't be required
+. ~/.setup/hardware/configure-dpi-for-wayland 1.5 eDP-1 # For a 1080p screen?
+
 # Configure default screen brightness
 . ~/.setup/hardware/configure-default-display-brightness 30%
 
